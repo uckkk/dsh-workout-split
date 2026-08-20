@@ -1,0 +1,11 @@
+# dsh-workout-split · 训练分化计划
+
+## 工具
+
+- `workout_split`：训练分化计划：按参数精确计算，返回详细结果。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-workout-split
+```
